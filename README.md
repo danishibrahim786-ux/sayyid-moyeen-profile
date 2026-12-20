@@ -14,3 +14,6 @@ Static profile website hosted using Firebase Hosting and deployed from GitHub Ac
 Firebase URL will be shown in Firebase Console → Hosting after the first successful deploy (usually `https://PROJECT_ID.web.app`).
 
 Before public launch, replace the contact/social/photo placeholders in `index.html` with verified details.
+
+
+Firebase deployment trigger check: workflow runs automatically after repository updates.
